@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.mihsanalam.com/">
-    <img alt="mihsan — full stack engineer" width="880" src="https://files.catbox.moe/woc5hz.gif" />
+    <img alt="mihsan — full stack engineer" width="880" src="mihsan-terminal.gif" />
   </a>
 </p>
 
