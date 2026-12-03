@@ -3,29 +3,9 @@
 
 <p align="center">
   <a href="https://www.mihsanalam.com/">
-    <img alt="mihsan — full stack engineer" width="880" src="mihsan-terminal.gif" />
+    <img alt="mihsan — full stack engineer" width="880" src="flowers-ezgif.com-crop.gif" />
   </a>
 </p>
-
-<p align="center">
-  <a href="https://www.mihsanalam.com/">
-    <img alt="mihsan — full stack engineer" width="880" src="FromKlickpin.com-PrintableWallArtIdeasforWeekend40311-pin-id-967851776164876099-ezgif.com-video-to-gif-converter.gif" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.mihsanalam.com/">
-    <img alt="mihsan — full stack engineer" width="880" src="FromKlickpin.com-FrombeginnertoobsessedBookmarkthesecreativeflowerbedideasthatlookhigh-endbutstaypracticalwithbeginner-friendly-ezgif.com-video-to-gif-converter (1).gif" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.mihsanalam.com/">
-    <img alt="mihsan — full stack engineer" width="880" src="flowers.gif" />
-  </a>
-</p>
-
-
 
 <p align="center">
   <a href="https://www.mihsanalam.com/">
