@@ -23,5 +23,5 @@
 </p>
 
 <div align="center">
-  <sub>Made with ❤️ by Mihsan · Let's build something great together</sub>
+  <sub>Made with ❤️ by Mihsan - Let's build something great together</sub>
 </div>
